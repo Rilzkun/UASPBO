@@ -2,7 +2,7 @@
 
 ## Deskripsi Program
 
-Program ini merupakan aplikasi sederhana berbasis Java untuk mengelola data member pada Mulawarman Fitness. Program menerapkan konsep Object Oriented Programming (OOP) seperti Abstraction, Encapsulation, Inheritance, Polymorphism, Interface, Overriding, dan Overloading.
+Program ini merupakan aplikasi sederhana berbasis Java untuk mengelola data member pada Mulawarman Fitness. Program menerapkan konsep Object Oriented Programming (OOP) yang meliputi Encapsulation, Inheritance, dan Polymorphism. Selain itu, program juga menggunakan perulangan (looping) serta dua metode percabangan, yaitu if-else dan switch-case, untuk mengatur alur dan proses pengelolaan data member.
 
 Pengguna dapat menambahkan, melihat, mengubah, dan menghapus data member fitness melalui menu berbasis terminal.
 
